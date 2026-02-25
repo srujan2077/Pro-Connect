@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap');
+
+:root {
+  --p-black: #000000;
+  --p-white: #ffffff;
+  --p-gray: #f9f9f9;
+  --p-border: #eeeeee;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--p-white);
+  color: var(--p-black);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* 1. GLOBAL LAYOUT - THE CENTERING BLOCKS */
+.premium-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers navbar and main content horizontally */
+}
+
+.premium-main {
+  width: 100%;
+  max-width: 1200px; /* Limits content width for better readability */
+  padding: 60px 5%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the Hero section and Grid content */
+}
+
+/* 2. PREMIUM LOGIN - FIXED ALIGNMENT */
+.premium-login-wrapper {
+  background: var(--p-black);
+  height: 100vh;
+  width: 100vw; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  z-index: 1000;
+} 
+
+.premium-card {
+  background: var(--p-white);
+  padding: 60px;
+  width: 90%; 
+  max-width: 450px; 
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  box-sizing: border-box;
+}
+
+.premium-logo {
+  font-size: 2.5rem;
+  font-weight: 800;
+  border-bottom: 4px solid var(--p-black);
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--p-black);
+}
+
+.role-btn {
+  width: 100%;
+  padding: 20px;
+  margin-top: 15px;
+  background: var(--p-white);
+  border: 1px solid var(--p-black);
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: left;
+  color: var(--p-black);
+  font-family: inherit;
+}
+
+.role-btn:hover {
+  background: var(--p-black);
+  color: var(--p-white);
+}
+
+.role-label { 
+  display: block; 
+  font-weight: 700; 
+  text-transform: uppercase; 
+  letter-spacing: 1px; 
+  color: inherit; 
+}
+
+.role-desc { 
+  font-size: 0.75rem; 
+  opacity: 0.7; 
+  color: inherit; 
+}
+
+/* 3. PREMIUM NAVIGATION - CENTERED SPREAD */
+.premium-nav {
+  width: 100%;
+  max-width: 1200px;
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--p-border);
+  box-sizing: border-box;
+}
+
+.nav-brand { font-weight: 800; font-size: 1.4rem; cursor: pointer; letter-spacing: 2px; }
+.nav-brand span { font-weight: 300; }
+
+.nav-links-container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  color: var(--p-black);
+  padding: 5px 10px;
+}
+
+/* 4. PREMIUM GRID & CARDS */
+.premium-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0;
+  justify-items: center;
+}
+
+.premium-item-card {
+  width: 100%;
+  max-width: 380px;
+  border: 1px solid var(--p-border);
+  padding: 40px;
+  background: white;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.premium-item-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--p-black);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.category-tag {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: var(--p-black);
+  color: white;
+  padding: 5px 12px;
+  display: inline-block;
+  margin-bottom: 20px;
+  width: fit-content;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.premium-btn-logout {
+  background: var(--p-black);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.premium-btn-logout:hover {
+  opacity: 0.8;
+}
+
+/* 5. ANIMATIONS */
+.fade-in { animation: fadeIn 0.8s ease-out; }
+@keyframes fadeIn { 
+  from { opacity: 0; transform: translateY(10px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
